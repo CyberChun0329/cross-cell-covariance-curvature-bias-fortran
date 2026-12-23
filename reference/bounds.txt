@@ -1,0 +1,40 @@
+pi [3141592653589793238, 3141592653589793239] in 1e-18 units
+2/sqrt(10*pi) [356824823230554222, 356824823230554223] in 1e-18 units
+Integral p = 1/24, integral |p-1/32| = 1/32, mean psi = 1/32.
+
+Appendix B.7, 28800 sites (240 by 120), s = 1/120, F = 8
+sum K_j  [1289.9639783858332, 1289.9639783858333]
+sum min K  [1283.5766504692657, 1283.5766504692658]
+sum rho_j  [6.4066835359067, 6.4066835359069]
+T_x  [15.6986856726005, 15.6986856726006]
+T_y  [23.5186633319685, 23.5186633319687]
+Bounds in 1e-6 units, rounded outwards
+(B.13) lower bound on R_*  [3.0950440067256, 3.0950440067257]
+(B.12) kernel value term  [3.1104455497343, 3.1104455497344]
+(B.12) kernel variation term  [0.0978386921153, 0.0978386921154]
+(B.12) face term  [0.0945634379932, 0.0945634379933]
+(B.12) B_Q  [3.3028476798429, 3.3028476798430]
+OLS quadratic witness absolute-bias lower bound  [3.7439277286712, 3.7439277286713]
+OLS quadratic witness absolute-bias upper bound  [4.5471581632164, 4.5471581632165]
+OLS quadratic witness signed bias  [-4.5471581632165, -3.7439277286712]
+3.095 < 1e6 R_* <= 1e6 R(Q) < 3.303 < 3.5 < 3.743 < 1e6 R(OLS).
+
+1024 sites (64 by 16), sx = 1/32, sy = 1/16, F = 8
+Q exact upper bound 116557658831/786432000000000
+Q upper in 1e-12 units 148210728
+
+OLS Peano enclosure, subdivisions per cell axis n = 64
+x part upper in 1e-12 units 29644287
+y part upper in 1e-12 units 115171814
+kernel replacement upper in 1e-12 units 2612825
+OLS exact upper bound 9118114704133337617/61847529062400000000000
+OLS upper in 1e-12 units 147428925
+
+OLS Peano enclosure, subdivisions per cell axis n = 96
+x part upper in 1e-12 units 29309369
+y part upper in 1e-12 units 113888907
+kernel replacement upper in 1e-12 units 1163687
+OLS exact upper bound 67800270182360650243/469654673817600000000000
+OLS upper in 1e-12 units 144361963
+Both 1024-site exact-moment bias bounds are strictly below 1/5000.
+PASS ENCLOSURES

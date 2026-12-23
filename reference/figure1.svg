@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780.00000" height="505.00000" viewBox="0 0 780.00000 505.00000">
+<title>Figure 1. Absolute OLS bias by Gaussian width</title><rect width="100%" height="100%" fill="white"/>
+<line x1="88.00000" y1="78.00000" x2="88.00000" y2="438.00000" stroke="black" stroke-width="2"/>
+<line x1="88.00000" y1="438.00000" x2="753.00000" y2="438.00000" stroke="black" stroke-width="2"/>
+<line x1="121.67089" y1="438.00000" x2="121.67089" y2="443.00000" stroke="black" stroke-width="2"/>
+<text x="121.67089" y="465.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">-3.50</text>
+<line x1="261.96624" y1="438.00000" x2="261.96624" y2="443.00000" stroke="black" stroke-width="2"/>
+<text x="261.96624" y="465.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">-3.00</text>
+<line x1="402.26160" y1="438.00000" x2="402.26160" y2="443.00000" stroke="black" stroke-width="2"/>
+<text x="402.26160" y="465.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">-2.50</text>
+<line x1="542.55696" y1="438.00000" x2="542.55696" y2="443.00000" stroke="black" stroke-width="2"/>
+<text x="542.55696" y="465.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">-2.00</text>
+<line x1="682.85232" y1="438.00000" x2="682.85232" y2="443.00000" stroke="black" stroke-width="2"/>
+<text x="682.85232" y="465.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">-1.50</text>
+<line x1="83.00000" y1="422.25000" x2="88.00000" y2="422.25000" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="428.25000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-17</text>
+<line x1="83.00000" y1="377.25000" x2="88.00000" y2="377.25000" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="383.25000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-16</text>
+<line x1="83.00000" y1="332.25000" x2="88.00000" y2="332.25000" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="338.25000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-15</text>
+<line x1="83.00000" y1="287.25000" x2="88.00000" y2="287.25000" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="293.25000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-14</text>
+<line x1="83.00000" y1="242.25000" x2="88.00000" y2="242.25000" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="248.25000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-13</text>
+<line x1="83.00000" y1="197.25000" x2="88.00000" y2="197.25000" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="203.25000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-12</text>
+<line x1="83.00000" y1="152.25000" x2="88.00000" y2="152.25000" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="158.25000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-11</text>
+<line x1="83.00000" y1="107.25000" x2="88.00000" y2="107.25000" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="113.25000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-10</text>
+<text x="420.50000" y="493.00000" font-family="Arial,sans-serif" font-size="20.00000" text-anchor="middle">ln h</text>
+<text x="29.00000" y="258.00000" font-family="Arial,sans-serif" font-size="20.00000" text-anchor="middle" transform="rotate(-90 29.00000 258.00000)">ln |bias|</text>
+<line x1="120.06144" y1="405.31741" x2="725.98070" y2="207.36790" stroke="black" stroke-width="2"/>
+<line x1="99.00000" y1="32.00000" x2="128.00000" y2="32.00000" stroke="black" stroke-width="2"/>
+<circle cx="113.00000" cy="32.00000" r="4.7" fill="black"/>
+<circle cx="714.75707" cy="210.22728" r="4.7" fill="black"/>
+<circle cx="520.26640" cy="275.58043" r="4.7" fill="black"/>
+<circle cx="325.77574" cy="338.51966" r="4.7" fill="black"/>
+<circle cx="131.28507" cy="401.04326" r="4.7" fill="black"/>
+<text x="137.00000" y="38.00000" font-family="Arial,sans-serif" font-size="19.00000" text-anchor="start">&#969; = 0.25</text>
+<line x1="120.06144" y1="323.94870" x2="725.98070" y2="130.79167" stroke="black" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="330.00000" y1="32.00000" x2="359.00000" y2="32.00000" stroke="black" stroke-width="2" stroke-dasharray="8 5"/>
+<rect x="339.50000" y="27.50000" width="9" height="9" stroke="black" stroke-width="2" fill="white"/>
+<rect x="710.25707" y="130.10895" width="9" height="9" stroke="black" stroke-width="2" fill="white"/>
+<rect x="515.76640" y="191.57950" width="9" height="9" stroke="black" stroke-width="2" fill="white"/>
+<rect x="321.27574" y="253.73324" width="9" height="9" stroke="black" stroke-width="2" fill="white"/>
+<rect x="126.78507" y="316.05905" width="9" height="9" stroke="black" stroke-width="2" fill="white"/>
+<text x="368.00000" y="38.00000" font-family="Arial,sans-serif" font-size="19.00000" text-anchor="start">&#969; = 0.50</text>
+<line x1="120.06144" y1="318.28892" x2="725.98070" y2="125.54179" stroke="black" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="561.00000" y1="32.00000" x2="590.00000" y2="32.00000" stroke="black" stroke-width="2" stroke-dasharray="8 5"/>
+<polygon points="575.00000,26.00000 570.00000,36.00000 580.00000,36.00000" stroke="black" stroke-width="2" fill="white"/>
+<polygon points="714.75707,123.43557 709.75707,133.43557 719.75707,133.43557" stroke="black" stroke-width="2" fill="white"/>
+<polygon points="520.26640,184.58787 515.26640,194.58787 525.26640,194.58787" stroke="black" stroke-width="2" fill="white"/>
+<polygon points="325.77574,246.66549 320.77574,256.66549 330.77574,256.66549" stroke="black" stroke-width="2" fill="white"/>
+<polygon points="131.28507,308.97248 126.28507,318.97248 136.28507,318.97248" stroke="black" stroke-width="2" fill="white"/>
+<text x="599.00000" y="38.00000" font-family="Arial,sans-serif" font-size="19.00000" text-anchor="start">&#969; = 1.00</text>
+</svg>

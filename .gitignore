@@ -1,0 +1,13 @@
+/build/
+/build-checked/
+/results/
+/results-checked/
+/one-thread/
+/serial/
+/serial-results/
+/extra/
+/fixed_order80
+/figure-pdf/
+*.o
+*.mod
+.DS_Store

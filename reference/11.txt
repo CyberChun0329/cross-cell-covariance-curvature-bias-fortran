@@ -1,0 +1,21 @@
+ GaN fixed-budget comparison: M=1200, sigma=0.37
+    Nx   Ny    m                variance                   bias                    MSE
+   12    4    5    1.02947784206510D-06    1.36238113083026D-05    1.02966345029967D-06
+   15    5    4    1.02949723805674D-06    1.44755242827838D-05    1.02970677886000D-06
+   20   15    2    1.02956983227064D-06    8.45563200627120D-06    1.02964132998327D-06
+ GaN noise comparison: Nx=15, Ny=5, m=4
+ Scan order (i,j,k,k'), k' varies fastest
+ AR(1) rho:  0.50000000000000000        Contaminated sites:          60
+ Monte Carlo replicates:        5000   Park-Miller seed: 20261212
+                          Reference deficit    3.19479992656536D-02
+                   Noiseless fitted deficit    3.19624747899363D-02
+                     Fitted minus reference    1.44755242827838D-05
+                         Sum of OLS weights    8.95803165535133D-02
+            Contaminated mean shift (p*a*J)    4.47901582767566D-04
+               Mean of conditional variance    1.35402575017024D-06
+               Variance of conditional mean    3.95944732875857D-10
+ Model                 Analytic mean           Analytic SD               MC mean                 MC SD
+iid             3.196247478994D-02    1.014641433245D-03    3.196081415291D-02    1.014123681034D-03
+AR(1)           3.196247478994D-02    1.755705864466D-03    3.197248124115D-02    1.791543983184D-03
+contaminated    3.241037637270D-02    1.163796242863D-03    3.243337459203D-02    1.166260631688D-03
+ Analytic moment and Monte Carlo checks: PASS

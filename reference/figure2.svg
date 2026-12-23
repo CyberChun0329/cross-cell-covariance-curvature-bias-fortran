@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780.00000" height="505.00000" viewBox="0 0 780.00000 505.00000">
+<title>Figure 2. Analytical variance fit and Monte Carlo estimates</title><rect width="100%" height="100%" fill="white"/>
+<line x1="88.00000" y1="78.00000" x2="88.00000" y2="438.00000" stroke="black" stroke-width="2"/>
+<line x1="88.00000" y1="438.00000" x2="753.00000" y2="438.00000" stroke="black" stroke-width="2"/>
+<line x1="106.26087" y1="438.00000" x2="106.26087" y2="443.00000" stroke="black" stroke-width="2"/>
+<text x="106.26087" y="465.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">3.50</text>
+<line x1="258.43478" y1="438.00000" x2="258.43478" y2="443.00000" stroke="black" stroke-width="2"/>
+<text x="258.43478" y="465.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">4.50</text>
+<line x1="410.60870" y1="438.00000" x2="410.60870" y2="443.00000" stroke="black" stroke-width="2"/>
+<text x="410.60870" y="465.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">5.50</text>
+<line x1="562.78261" y1="438.00000" x2="562.78261" y2="443.00000" stroke="black" stroke-width="2"/>
+<text x="562.78261" y="465.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">6.50</text>
+<line x1="714.95652" y1="438.00000" x2="714.95652" y2="443.00000" stroke="black" stroke-width="2"/>
+<text x="714.95652" y="465.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">7.50</text>
+<line x1="83.00000" y1="412.80000" x2="88.00000" y2="412.80000" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="418.80000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-20</text>
+<line x1="83.00000" y1="340.80000" x2="88.00000" y2="340.80000" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="346.80000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-19</text>
+<line x1="83.00000" y1="268.80000" x2="88.00000" y2="268.80000" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="274.80000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-18</text>
+<line x1="83.00000" y1="196.80000" x2="88.00000" y2="196.80000" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="202.80000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-17</text>
+<line x1="83.00000" y1="124.80000" x2="88.00000" y2="124.80000" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="130.80000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-16</text>
+<text x="420.50000" y="493.00000" font-family="Arial,sans-serif" font-size="20.00000" text-anchor="middle">ln cell count</text>
+<text x="29.00000" y="258.00000" font-family="Arial,sans-serif" font-size="20.00000" text-anchor="middle" transform="rotate(-90 29.00000 258.00000)">ln variance</text>
+<line x1="94.95981" y1="89.61059" x2="740.00724" y2="394.82835" stroke="black" stroke-width="2"/>
+<line x1="99.00000" y1="32.00000" x2="128.00000" y2="32.00000" stroke="black" stroke-width="2"/>
+<text x="137.00000" y="38.00000" font-family="Arial,sans-serif" font-size="19.00000" text-anchor="start">Analytical fit to Eq. (45)</text>
+<circle cx="459.00000" cy="32.00000" r="4.7" fill="black"/>
+<circle cx="101.04677" cy="93.68056" r="4.7" fill="black"/>
+<circle cx="312.00461" cy="191.08922" r="4.7" fill="black"/>
+<circle cx="522.96244" cy="292.35959" r="4.7" fill="black"/>
+<circle cx="733.92028" cy="391.12112" r="4.7" fill="black"/>
+<text x="483.00000" y="38.00000" font-family="Arial,sans-serif" font-size="19.00000" text-anchor="start">Monte Carlo (Park&#8211;Miller)</text>
+</svg>

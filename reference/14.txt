@@ -1,0 +1,21 @@
+Appendix C.1: fixed-weight calibration
+Calibrated correlation length per axis  0.25000
+   delta  points    sampled factor                lx                ly
+    0.05     257      1.0421072709      0.2625000000      0.2625000000
+    0.10     257      1.0834719276      0.2750000000      0.2750000000
+    0.20     257      1.1637914307      0.3000000000      0.3000000000
+    0.30    4097      1.2407314504      0.3250000000      0.3250000000
+    0.50     257      1.3841891393      0.3750000000      0.3750000000
+Grid first last step    2.375000000000000E-01    2.625000000000000E-01    9.765625000000009E-05
+Grid first last step    2.250000000000000E-01    2.750000000000000E-01    1.953125000000001E-04
+Grid first last step    2.000000000000000E-01    3.000000000000000E-01    3.906249999999999E-04
+Grid first last step    1.750000000000000E-01    3.250000000000000E-01    3.662109375000001E-05
+Grid first last step    1.250000000000000E-01    3.750000000000000E-01    9.765625000000000E-04
+C.2 interpolation remainder in Q   7.4683195091E-05
+C.2 numerical upper bound   1.2690833167E+00
+Upward-rounded factor for Table 2  1.27
+C.2 bounds interpolation in exact arithmetic.
+Floating-point and weight errors are unenclosed.
+Wrote kappa.dat for program 08.
+Sensitivity only (C.2): allowance upper_bound rounded_factor relative_width physical_coverage
+Sharper calibration    2.071866669847544E-05    1.248661370391164E+00    1.250000000000000E+00    1.364120667274917E+01    9.301826373737450E-01

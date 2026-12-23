@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780.00000" height="505.00000" viewBox="0 0 780.00000 505.00000">
+<title>Figure 3. Variance under independent and correlated errors</title><rect width="100%" height="100%" fill="white"/>
+<line x1="88.00000" y1="78.00000" x2="88.00000" y2="438.00000" stroke="black" stroke-width="2"/>
+<line x1="88.00000" y1="438.00000" x2="753.00000" y2="438.00000" stroke="black" stroke-width="2"/>
+<line x1="121.67089" y1="438.00000" x2="121.67089" y2="443.00000" stroke="black" stroke-width="2"/>
+<text x="121.67089" y="465.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">-2.75</text>
+<line x1="261.96624" y1="438.00000" x2="261.96624" y2="443.00000" stroke="black" stroke-width="2"/>
+<text x="261.96624" y="465.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">-2.25</text>
+<line x1="402.26160" y1="438.00000" x2="402.26160" y2="443.00000" stroke="black" stroke-width="2"/>
+<text x="402.26160" y="465.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">-1.75</text>
+<line x1="542.55696" y1="438.00000" x2="542.55696" y2="443.00000" stroke="black" stroke-width="2"/>
+<text x="542.55696" y="465.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">-1.25</text>
+<line x1="682.85232" y1="438.00000" x2="682.85232" y2="443.00000" stroke="black" stroke-width="2"/>
+<text x="682.85232" y="465.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">-0.75</text>
+<line x1="83.00000" y1="426.54545" x2="88.00000" y2="426.54545" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="432.54545" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-19</text>
+<line x1="83.00000" y1="361.09091" x2="88.00000" y2="361.09091" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="367.09091" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-17</text>
+<line x1="83.00000" y1="295.63636" x2="88.00000" y2="295.63636" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="301.63636" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-15</text>
+<line x1="83.00000" y1="230.18182" x2="88.00000" y2="230.18182" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="236.18182" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-13</text>
+<line x1="83.00000" y1="164.72727" x2="88.00000" y2="164.72727" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="170.72727" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-11</text>
+<line x1="83.00000" y1="99.27273" x2="88.00000" y2="99.27273" stroke="black" stroke-width="2"/>
+<text x="78.00000" y="105.27273" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">-9</text>
+<text x="420.50000" y="493.00000" font-family="Arial,sans-serif" font-size="20.00000" text-anchor="middle">ln h</text>
+<text x="29.00000" y="258.00000" font-family="Arial,sans-serif" font-size="20.00000" text-anchor="middle" transform="rotate(-90 29.00000 258.00000)">ln variance</text>
+<line x1="104.10907" y1="407.04590" x2="710.02832" y2="265.67319" stroke="black" stroke-width="2"/>
+<line x1="99.00000" y1="32.00000" x2="128.00000" y2="32.00000" stroke="black" stroke-width="2"/>
+<circle cx="113.00000" cy="32.00000" r="4.7" fill="black"/>
+<circle cx="698.80469" cy="268.28704" r="4.7" fill="black"/>
+<circle cx="504.31403" cy="313.67606" r="4.7" fill="black"/>
+<circle cx="309.82336" cy="359.05181" r="4.7" fill="black"/>
+<circle cx="115.33270" cy="404.42326" r="4.7" fill="black"/>
+<text x="137.00000" y="38.00000" font-family="Arial,sans-serif" font-size="19.00000" text-anchor="start">Independent errors</text>
+<line x1="104.10907" y1="172.46061" x2="710.02832" y2="172.25287" stroke="black" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="330.00000" y1="32.00000" x2="359.00000" y2="32.00000" stroke="black" stroke-width="2" stroke-dasharray="8 5"/>
+<rect x="339.50000" y="27.50000" width="9" height="9" stroke="black" stroke-width="2" fill="white"/>
+<rect x="694.30469" y="167.71876" width="9" height="9" stroke="black" stroke-width="2" fill="white"/>
+<rect x="499.81403" y="167.86844" width="9" height="9" stroke="black" stroke-width="2" fill="white"/>
+<rect x="305.32336" y="167.91387" width="9" height="9" stroke="black" stroke-width="2" fill="white"/>
+<rect x="110.83270" y="167.92589" width="9" height="9" stroke="black" stroke-width="2" fill="white"/>
+<text x="368.00000" y="38.00000" font-family="Arial,sans-serif" font-size="19.00000" text-anchor="start">Correlated, &#8467; = 0.25</text>
+<line x1="104.10907" y1="123.10762" x2="710.02832" y2="123.05424" stroke="black" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="561.00000" y1="32.00000" x2="590.00000" y2="32.00000" stroke="black" stroke-width="2" stroke-dasharray="8 5"/>
+<polygon points="575.00000,26.00000 570.00000,36.00000 580.00000,36.00000" stroke="black" stroke-width="2" fill="white"/>
+<polygon points="698.80469,117.04522 693.80469,127.04522 703.80469,127.04522" stroke="black" stroke-width="2" fill="white"/>
+<polygon points="504.31403,117.08430 499.31403,127.08430 509.31403,127.08430" stroke="black" stroke-width="2" fill="white"/>
+<polygon points="309.82336,117.09562 304.82336,127.09562 314.82336,127.09562" stroke="black" stroke-width="2" fill="white"/>
+<polygon points="115.33270,117.09857 110.33270,127.09857 120.33270,127.09857" stroke="black" stroke-width="2" fill="white"/>
+<text x="599.00000" y="38.00000" font-family="Arial,sans-serif" font-size="19.00000" text-anchor="start">Correlated, &#8467; = 1.00</text>
+</svg>

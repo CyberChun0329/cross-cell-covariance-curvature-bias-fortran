@@ -1,0 +1,31 @@
+D.2 coefficient equivalence with binary128 (33 decimal digits)
+Relative Frobenius difference, nearest-rounded infinity-norm condition estimate, nearest-rounded relative solve diagnostic (internal bound before rounding)
+     reference 16 x axis h= 0.12500 ell= 0.05000    5.4534E-34    2.3180E+02    2.7176E-30
+      reference 4 y axis h= 0.25000 ell= 0.05000    2.1036E-34    1.5395E+01    1.6898E-31
+     reference 16 x axis h= 0.12500 ell= 0.25000    4.9770E-29    2.4330E+06    1.5249E-26
+      reference 4 y axis h= 0.25000 ell= 0.25000    6.6623E-31    3.9226E+04    2.6950E-28
+     reference 16 x axis h= 0.12500 ell= 0.50000    7.7537E-28    1.5468E+08    9.4732E-25
+      reference 4 y axis h= 0.25000 ell= 0.50000    4.9770E-29    2.4330E+06    1.5249E-26
+refinement Nx=8          h= 0.25000 ell= 0.25000    6.6623E-31    3.9226E+04    2.6950E-28
+refinement Nx=8          h= 0.25000 ell= 0.12500    1.7685E-32    7.3946E+02    7.0148E-30
+refinement Nx=16         h= 0.12500 ell= 0.25000    4.9770E-29    2.4330E+06    1.5249E-26
+refinement Nx=16         h= 0.12500 ell= 0.12500    6.6623E-31    3.9226E+04    2.6950E-28
+refinement Nx=32         h= 0.06250 ell= 0.25000    7.7537E-28    1.5468E+08    9.4732E-25
+refinement Nx=32         h= 0.06250 ell= 0.12500    4.9770E-29    2.4330E+06    1.5249E-26
+refinement Nx=64         h= 0.03125 ell= 0.25000    6.8349E-26    9.8836E+09    6.0274E-23
+refinement Nx=64         h= 0.03125 ell= 0.12500    7.7537E-28    1.5468E+08    9.4732E-25
+
+Bias estimates for Ny=Nx/2, m=4 (double-precision spatial integration)
+ Nx             x^2                Gaussian             x^2 y^2           Eq. (B.16)
+  8    3.611086175025E-03   -3.126921657060E-03    5.649756352598E-04    6.136950700478E-02
+ 16    3.701234757854E-03   -3.191642661017E-03    5.999894593159E-04    2.548592511189E-01
+ 32    3.724635162697E-03   -3.208225852340E-03    6.098754652240E-04    1.029341265757E+00
+ 64    3.730540019440E-03   -3.212399851011E-03    6.124230256120E-04    4.127404483964E+00
+
+Analytic limits (double-precision spatial integration)
+Eq. (82a), x^2           3.732513189730E-03
+Eq. (85), Gaussian      -3.213793750408E-03
+Eq. (85), x^2 y^2        6.132790850115E-04
+Eq. (85), mixed term     3.888034572635E-05
+Maximum 5-to-8-point shift per axis per quadrant:   1.0998E-15
+PASS. Coefficient equivalence, finite-grid values and fixed-profile limits.

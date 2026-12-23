@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780.00000" height="740.00000" viewBox="0 0 780.00000 740.00000">
+<title>Figure 4. Cross-cell share and GLS sensitivity</title><rect width="100%" height="100%" fill="white"/>
+<text x="423.00000" y="31.00000" font-family="Arial,sans-serif" font-size="22.00000" text-anchor="middle">(a) Shrinking correlation length</text>
+<line x1="98.00000" y1="82.00000" x2="98.00000" y2="285.00000" stroke="black" stroke-width="2"/>
+<line x1="98.00000" y1="285.00000" x2="748.00000" y2="285.00000" stroke="black" stroke-width="2"/>
+<line x1="93.00000" y1="285.00000" x2="98.00000" y2="285.00000" stroke="black" stroke-width="2"/>
+<text x="88.00000" y="291.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">0.00</text>
+<line x1="93.00000" y1="246.69811" x2="98.00000" y2="246.69811" stroke="black" stroke-width="2"/>
+<text x="88.00000" y="252.69811" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">0.20</text>
+<line x1="93.00000" y1="208.39623" x2="98.00000" y2="208.39623" stroke="black" stroke-width="2"/>
+<text x="88.00000" y="214.39623" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">0.40</text>
+<line x1="93.00000" y1="170.09434" x2="98.00000" y2="170.09434" stroke="black" stroke-width="2"/>
+<text x="88.00000" y="176.09434" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">0.60</text>
+<line x1="93.00000" y1="131.79245" x2="98.00000" y2="131.79245" stroke="black" stroke-width="2"/>
+<text x="88.00000" y="137.79245" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">0.80</text>
+<line x1="93.00000" y1="93.49057" x2="98.00000" y2="93.49057" stroke="black" stroke-width="2"/>
+<text x="88.00000" y="99.49057" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">1.00</text>
+<text x="423.00000" y="340.00000" font-family="Arial,sans-serif" font-size="20.00000" text-anchor="middle">Cells along x</text>
+<text x="39.00000" y="183.50000" font-family="Arial,sans-serif" font-size="20.00000" text-anchor="middle" transform="rotate(-90 39.00000 183.50000)">Variance share or ratio</text>
+<g id="panel-a-x-ticks">
+<line x1="127.54545" y1="285.00000" x2="127.54545" y2="290.00000" stroke="black" stroke-width="2"/>
+<text x="127.54545" y="312.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">8</text>
+<line x1="324.51515" y1="285.00000" x2="324.51515" y2="290.00000" stroke="black" stroke-width="2"/>
+<text x="324.51515" y="312.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">16</text>
+<line x1="521.48485" y1="285.00000" x2="521.48485" y2="290.00000" stroke="black" stroke-width="2"/>
+<text x="521.48485" y="312.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">32</text>
+<line x1="718.45455" y1="285.00000" x2="718.45455" y2="290.00000" stroke="black" stroke-width="2"/>
+<text x="718.45455" y="312.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">64</text>
+</g>
+<line x1="127.54545" y1="175.41721" x2="324.51515" y2="143.27622" stroke="black" stroke-width="2"/>
+<line x1="324.51515" y1="143.27622" x2="521.48485" y2="121.24876" stroke="black" stroke-width="2"/>
+<line x1="521.48485" y1="121.24876" x2="718.45455" y2="108.15786" stroke="black" stroke-width="2"/>
+<circle cx="127.54545" cy="175.41721" r="4.7" fill="black"/>
+<circle cx="324.51515" cy="143.27622" r="4.7" fill="black"/>
+<circle cx="521.48485" cy="121.24876" r="4.7" fill="black"/>
+<circle cx="718.45455" cy="108.15786" r="4.7" fill="black"/>
+<line x1="215.00000" y1="55.00000" x2="248.00000" y2="55.00000" stroke="black" stroke-width="2"/>
+<circle cx="231.00000" cy="55.00000" r="4.7" fill="black"/>
+<text x="258.00000" y="61.00000" font-family="Arial,sans-serif" font-size="19.00000" text-anchor="start">Cross-cell share</text>
+<line x1="127.54545" y1="93.49057" x2="324.51515" y2="185.41470" stroke="black" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="324.51515" y1="185.41470" x2="521.48485" y2="233.89923" stroke="black" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="521.48485" y1="233.89923" x2="718.45455" y2="259.00351" stroke="black" stroke-width="2" stroke-dasharray="8 5"/>
+<rect x="123.04545" y="88.99057" width="9" height="9" stroke="black" stroke-width="2" fill="white"/>
+<rect x="320.01515" y="180.91470" width="9" height="9" stroke="black" stroke-width="2" fill="white"/>
+<rect x="516.98485" y="229.39923" width="9" height="9" stroke="black" stroke-width="2" fill="white"/>
+<rect x="713.95455" y="254.50351" width="9" height="9" stroke="black" stroke-width="2" fill="white"/>
+<line x1="440.00000" y1="55.00000" x2="473.00000" y2="55.00000" stroke="black" stroke-width="2" stroke-dasharray="8 5"/>
+<rect x="451.50000" y="50.50000" width="9" height="9" stroke="black" stroke-width="2" fill="white"/>
+<text x="483.00000" y="61.00000" font-family="Arial,sans-serif" font-size="19.00000" text-anchor="start">Relative variance</text>
+<text x="423.00000" y="394.00000" font-family="Arial,sans-serif" font-size="22.00000" text-anchor="middle">(b) GLS refitted to each mixture</text>
+<line x1="98.00000" y1="430.00000" x2="98.00000" y2="660.00000" stroke="black" stroke-width="2"/>
+<line x1="98.00000" y1="660.00000" x2="748.00000" y2="660.00000" stroke="black" stroke-width="2"/>
+<line x1="93.00000" y1="623.68421" x2="98.00000" y2="623.68421" stroke="black" stroke-width="2"/>
+<text x="88.00000" y="629.68421" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">1.00</text>
+<line x1="93.00000" y1="563.15789" x2="98.00000" y2="563.15789" stroke="black" stroke-width="2"/>
+<text x="88.00000" y="569.15789" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">1.20</text>
+<line x1="93.00000" y1="502.63158" x2="98.00000" y2="502.63158" stroke="black" stroke-width="2"/>
+<text x="88.00000" y="508.63158" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">1.40</text>
+<line x1="93.00000" y1="442.10526" x2="98.00000" y2="442.10526" stroke="black" stroke-width="2"/>
+<text x="88.00000" y="448.10526" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="end">1.60</text>
+<text x="423.00000" y="715.00000" font-family="Arial,sans-serif" font-size="20.00000" text-anchor="middle">Independent variance fraction, &#951;</text>
+<text x="39.00000" y="545.00000" font-family="Arial,sans-serif" font-size="20.00000" text-anchor="middle" transform="rotate(-90 39.00000 545.00000)">GLS / OLS MSE</text>
+<line x1="98.00000" y1="623.68421" x2="748.00000" y2="623.68421" stroke="black" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="142.82759" y1="623.68421" x2="142.82759" y2="459.72166" stroke="black" stroke-width="2"/>
+<circle cx="142.82759" cy="459.72166" r="4.7" fill="black"/>
+<text x="142.82759" y="444.72166" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">1.542</text>
+<line x1="254.89655" y1="623.68421" x2="254.89655" y2="535.72174" stroke="black" stroke-width="2"/>
+<circle cx="254.89655" cy="535.72174" r="4.7" fill="black"/>
+<text x="254.89655" y="520.72174" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">1.291</text>
+<line x1="366.96552" y1="623.68421" x2="366.96552" y2="554.93726" stroke="black" stroke-width="2"/>
+<circle cx="366.96552" cy="554.93726" r="4.7" fill="black"/>
+<text x="366.96552" y="539.93726" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">1.227</text>
+<line x1="479.03448" y1="623.68421" x2="479.03448" y2="622.43208" stroke="black" stroke-width="2"/>
+<circle cx="479.03448" cy="622.43208" r="4.7" fill="black"/>
+<text x="479.03448" y="607.43208" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">1.004</text>
+<line x1="591.10345" y1="623.68421" x2="591.10345" y2="626.00427" stroke="black" stroke-width="2"/>
+<circle cx="591.10345" cy="626.00427" r="4.7" fill="black"/>
+<text x="591.10345" y="651.00427" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">0.992</text>
+<line x1="703.17241" y1="623.68421" x2="703.17241" y2="623.68421" stroke="black" stroke-width="2"/>
+<circle cx="703.17241" cy="623.68421" r="4.7" fill="black"/>
+<text x="703.17241" y="648.68421" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">1.000</text>
+<g id="panel-b-x-ticks">
+<line x1="142.82759" y1="660.00000" x2="142.82759" y2="665.00000" stroke="black" stroke-width="2"/>
+<text x="142.82759" y="687.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">0.000</text>
+<line x1="254.89655" y1="660.00000" x2="254.89655" y2="665.00000" stroke="black" stroke-width="2"/>
+<text x="254.89655" y="687.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">0.001</text>
+<line x1="366.96552" y1="660.00000" x2="366.96552" y2="665.00000" stroke="black" stroke-width="2"/>
+<text x="366.96552" y="687.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">0.010</text>
+<line x1="479.03448" y1="660.00000" x2="479.03448" y2="665.00000" stroke="black" stroke-width="2"/>
+<text x="479.03448" y="687.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">0.100</text>
+<line x1="591.10345" y1="660.00000" x2="591.10345" y2="665.00000" stroke="black" stroke-width="2"/>
+<text x="591.10345" y="687.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">0.200</text>
+<line x1="703.17241" y1="660.00000" x2="703.17241" y2="665.00000" stroke="black" stroke-width="2"/>
+<text x="703.17241" y="687.00000" font-family="Arial,sans-serif" font-size="18.00000" text-anchor="middle">1.000</text>
+</g>
+</svg>

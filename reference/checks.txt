@@ -1,0 +1,28 @@
+Eq. (8) positive time integral in binary128 (33 decimal digits)
+R, time factor, abs differences at orders 22 and 28: 0.5   1.17575429398462585947290791493898E-01   2.528E-34   1.204E-34
+R, time factor, abs differences at orders 22 and 28: 1.0   4.40824964525260005280321221370907E-01   5.778E-34   1.444E-34
+R, time factor, abs differences at orders 22 and 28: 1.7   1.15697744141589581760831004253606E+00   1.926E-34   1.926E-33
+Reference calculations at (16,4,4)
+Direct quadrature, dense covariance and tensor product:    1.321876033800814E-05   1.321876033801050E-05
+ell, product of axis condition numbers: 0.25   1.806427053195326E+11
+ell, product of axis condition numbers: 0.50   7.701182571536055E+14
+eta=0.001, fitted coverage with original pure GLS interval:   0.7685401483
+Q order 5 vs 8, maximum absolute weight difference:   3.2526E-19
+Section 4.5, integral K^2 and variance ratios:    4.511493941745199E-03   8.865726697523604E-01   9.220392301300783E-01   9.462624640780704E-01   9.627840282441342E-01
+GLS B_safe at F=8, Eq. (79):    1.685463884884604E+00
+Affine residuals (1,x,y):   16   4 OLS   6.45236E-16   2.33835E-16   1.01644E-19
+Affine residuals (1,x,y):   16   4 Q     7.03932E-16   1.96430E-16   3.38813E-20
+Affine residuals (1,x,y):   23  12 OLS   6.53560E-16   6.06814E-18  -6.20028E-19
+Affine residuals (1,x,y):   23  12 Q     5.50609E-16  -2.61496E-17   8.47033E-20
+Affine residuals (1,x,y):   30  15 OLS   6.68265E-16   1.45781E-16   1.55007E-19
+Affine residuals (1,x,y):   30  15 Q     6.33098E-16   2.14226E-16  -3.30343E-20
+SiC, reference deficit at 96 points per axis:    5.186771200077888E-02
+SiC, regions, bias, variance, MSE, within:  1   8.877155458788955E-04   1.327225027641258E-05   1.406028916680765E-05   1.327225027641258E-05
+SiC, regions, bias, variance, MSE, within:  3  -1.651926005382699E-16   5.376179869232322E-06   5.376179869232322E-06   4.915255787257143E-06
+Independent MRG32k3a, Box-Muller normals, all six initial state components 20261214; 5000 repetitions, y index fastest
+cells  analytic_variance  sample_variance  sample_over_analytic
+   32   1.762763388337182E-07   1.751005101976312E-07   9.933296286735557E-01
+  128   4.406084686089351E-08   4.306867741510487E-08   9.774818344068360E-01
+  512   1.101460171648809E-08   1.114555945792014E-08   1.011889466800785E+00
+ 2048   2.753610744586240E-09   2.839782596083851E-09   1.031294129595851E+00
+PASS. Independent time, spatial, SiC and simulation checks.

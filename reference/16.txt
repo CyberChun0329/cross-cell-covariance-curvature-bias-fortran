@@ -1,0 +1,55 @@
+ ==============================================
+ Program 16: double-precision numerical checks
+ ==============================================
+ --- Projection bound at (15,5,4), reference 1.9724e-4 ---
+    B_safe  (15,5,4)    5.72755492913254D-03
+    B_proj  (15,5,4)    1.97244242990706D-04
+     rel.dev  B_proj    9.61931143378940D-16
+  Projection bound check : PASS
+       J = int int K    8.95803165535139D-02
+ --- block A: f = 4(x^2+y^2), Ny = Nx/2, m = 4 ---
+    Nx    bias_OLS        OLS/(Ds/32)     bias_Q          Q/(Ds/32)
+      8  -2.255152D-04    1.2889  -7.111415D-05    0.4065
+     16  -5.783680D-05    1.3223  -1.622086D-05    0.3708
+     32  -1.454993D-05    1.3306  -3.852701D-06    0.3523
+     64  -3.643145D-06    1.3326  -9.373769D-07    0.3429
+  finite-grid OLS: 1.289 -> 1.333 (increasing)
+  finite-grid Q:   0.406 -> 0.343 (decreasing)
+  A3 OLS endpoints : PASS
+  A3 OLS monotone  : PASS
+  A4 Q endpoints   : PASS
+  A4 Q monotone    : PASS
+ --- block B: (60,30,4), the 28800-site grid ---
+      1e6 |bias_OLS|    4.14479386218192D+00
+        1e6 |bias_Q|    1.06849486386507D+00
+ 1e6 bias_OLS signed   -4.14479386218192D+00
+  B.7 endpoint estimates in units of 1e-6
+  See bounds.txt from make run for outward enclosures.
+   OLS witness lower    3.74392772867125D+00
+   OLS witness upper    4.54715816321654D+00
+    (B.13) R_* lower    3.09504400672565D+00
+    (B.12) B_Q upper    3.30284767984298D+00
+  B.7 OLS endpoint estimates : PASS
+  B.12/B.13 endpoint estimates : PASS
+  OLS bias estimate between endpoints : PASS
+  Q bias estimate within B_Q estimate : PASS
+ --- block C1: GLS, Gaussian omega=0.5, l=0.25 ---
+    Nx      bias
+      8  -3.126922D-03
+     16  -3.191643D-03
+     32  -3.208226D-03
+     64  -3.212400D-03
+  finite grids: -0.003127 -0.003192 -0.003208 -0.003212
+  C1 finite grids : PASS
+ --- block C2: GLS, f = x^2 y^2, l = (0.25,0.125) ---
+    Nx    1e4*bias
+      8   5.649756D+00
+     16   5.999895D+00
+     32   6.098755D+00
+     64   6.124230D+00
+  finite grids: 5.650 6.000 6.099 6.124
+  C2 all four : PASS
+  See gls_precision.txt from make run for the analytic limits.
+ ==============================================
+ ALL NUMERICAL CHECKS : PASS
+ ==============================================

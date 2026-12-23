@@ -1,0 +1,9 @@
+Figure 1, omega = 0.25, log-log least-squares slope   2.0370442007
+Figure 1, omega = 0.50, log-log least-squares slope   1.9877261716
+Figure 1, omega = 1.00, log-log least-squares slope   1.9835079955
+Figure 2, Eq. (45), log-log least-squares slope  -1.0000595542
+Figure 2, Park-Miller, log-log least-squares slope  -0.9954516206
+Figure 3, Independent, log-log least-squares slope   2.0003882945
+Figure 3, ell = 0.25, log-log least-squares slope   0.0029395697
+Figure 3, ell = 1.00, log-log least-squares slope   0.0007553992
+Figure 4 uses both CSVs from analysis.f90. Panel (b) refits each mixture.
